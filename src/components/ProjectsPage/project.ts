@@ -172,7 +172,7 @@ let projects: ProjectData[] = [
         title: "Bump map to Normal map converter",
         image: bumptonormal,
         tags: ["Python", "PyGame", "wxPython"],
-        desc: `Program that can take a bump map and convert it to a normal map. A Bump/Normal map is used in on 3D graphics to emulate uneven surfaces. A bump map does this by at each pixel specifying the height with a darker or lighter pixel. A normal map achives this by using the 3 color channels (Red, Green and Blue) to represent surface vectors in  all three dimentions (X, Y and Z).`,
+        desc: `Converts a bump map into a normal map, two ways of faking uneven surfaces in 3D graphics. A bump map stores height as brightness, while a normal map stores surface direction in its red, green and blue channels (X, Y and Z). The program works out the slope between neighboring pixels in the bump map and turns it into those directions.`,
         time: "2016"
     },
     {
