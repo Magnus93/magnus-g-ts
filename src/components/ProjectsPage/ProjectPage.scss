@@ -155,6 +155,13 @@
     }
 }
 
+.project-link-icon {
+    height: 1em;
+    vertical-align: -0.125em;
+    margin-right: 0.4em;
+    filter: invert(var(--invert-svg));
+}
+
 
 /* for desktop */
 @media only screen and (min-width: 40em) {

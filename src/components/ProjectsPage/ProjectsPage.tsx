@@ -4,6 +4,7 @@ import "./ProjectPage.scss";
 // get our fontawesome imports
 import { faExternalLinkAlt } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import githubIcon from "../AboutPage/svg/github-icon.svg";
 
 interface TagCounter {
     name: string
@@ -85,6 +86,9 @@ class ProjectsPage extends React.Component {
                       return (
                         <div key={link_index} className="project-link-div">
                           <a href={link.href} target="_blank" rel="noreferrer">
+                            {link.href.includes("github.com") && (
+                              <img src={githubIcon} className="project-link-icon" alt="" />
+                            )}
                             {link.name} <FontAwesomeIcon icon={faExternalLinkAlt} />
                           </a>
                         </div>

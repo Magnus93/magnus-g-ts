@@ -9,6 +9,7 @@ import matrixscreen from "./img/matrixscreenshot.png";
 import flyingtree from "./img/flying-tree.png";
 import scottish from "./img/scottish.png";
 import themechooser from "./img/theme-chooser.png";
+import rgbcomma from "./img/rgb-vscode-extension.png"
 import kronkgame from "./img/kronkgame.jpg";
 
 interface Link {
@@ -34,11 +35,11 @@ let projects: ProjectData[] = [
         time: "2018 - current",
         links: [
             {
-                name: "StochSD Source Code",
+                name: "Source code",
                 href: "https://github.com/stochsd/stochsd/",
             },
             {
-                name: "Try StochSD Online",
+                name: "Try it online",
                 href: "https://stochsd.sourceforge.io/software",
             }
         ]
@@ -53,6 +54,17 @@ let projects: ProjectData[] = [
             "name": "StochSD Homepage",
             "href": "https://stochsd.sourceforge.io"
         }]
+    },
+    {
+        title: "Preview comma separated css variables",
+        image: rgbcomma,
+        tags: ["TypeScript"],
+        desc: "At my company we where using comma separated rgb values for color so we could do: \"rgb(var(--css-var), 0.5)\". But that did not give me any preview in vscode which annoyed me, so I made an extension to fix it.",
+        time: "2024",
+        links: [
+            {name: "Extension", href: "https://marketplace.visualstudio.com/items?itemName=magnusg93.css-comma-color"},
+            {name: "Source code", href: "https://github.com/Magnus93/css-comma-color"}
+        ]
     },
     {
         title: "Portfolio website",
@@ -76,7 +88,7 @@ let projects: ProjectData[] = [
         title: "GreyKeep Firefox Addon",
         image: greykeepimg,
         tags: ["JavaScript"],
-        desc: "Firefox addon that changes background in Google Keep from white to a light grey. I prefered to have some contrast between background and the notes so I added it for myself.",
+        desc: "Firefox addon that changes background in Google Keep from white to a light grey. I prefered to have some contrast between background and the notes so I added it for myself. It's been broken since a long time back, but was fun to learn how to make an extension",
         time: "2018 Oct",
         links: [{
             "name": "GreyKeep",
@@ -112,7 +124,7 @@ let projects: ProjectData[] = [
         time: "2017 Jan",
         links: [
             {
-                name: "Try it in Chrome - NOT FIREFOX",
+                name: "Try it (Chrome only)",
                 href: "https://matrixscreen.pages.dev/"
             },
             {
@@ -146,7 +158,10 @@ let projects: ProjectData[] = [
             During Linjear Algebra at University I wanted to apply the Math I was learning so I made a simple 3D to 2D projection in PyGame.
             The program had some simple geometric primitives (sphere, cylinder, torus) that could be rotated with the mouse.
         `,
-        time: "2016"
+        time: "2016",
+        links: [
+            {name: "Source code", href: "https://github.com/Magnus93/python-3D-shapes"}
+        ]
     },
     {
         title: "Bump map to Normal map converter",
