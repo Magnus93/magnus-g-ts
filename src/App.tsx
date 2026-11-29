@@ -52,7 +52,7 @@ class App extends React.Component<{}, {theme: string}> {
                   <AboutPage/>
                 </Route>
                 <Route path="/">
-                  <ProjectsPage/>
+                  <AboutPage/>
                 </Route>
               </Switch>
           </BrowserRouter>
