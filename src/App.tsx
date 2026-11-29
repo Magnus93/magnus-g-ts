@@ -11,7 +11,7 @@ class App extends React.Component<{}, {theme: string}> {
     super(props);
     let theme : any = localStorage.getItem("theme");
     this.state = {
-      theme: theme ? theme : "light"
+      theme: theme ? theme : (window.matchMedia?.("(prefers-color-scheme: dark)").matches ? "dark" : "light")
     };
   }
 
