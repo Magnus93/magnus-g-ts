@@ -31,7 +31,7 @@ class AboutPage extends React.Component {
 				<div className="content">
 					<h1>Magnus Gustafsson - <span> Fullstack Developer </span></h1>
 					<p>
-						I'm a <strong>fullstack developer</strong> in Uppsala with <strong>nearly six years in fintech</strong>, currently at <a href="https://pax2pay.com/">Pax2pay</a>, where I work on the customer dashboard and the ledger behind our payment cards. Most of my work is in TypeScript: web components in StencilJS on the frontend, and Cloudflare Workers, Java and Postgres on the backend.
+						I'm a developer in Uppsala with <strong>nearly six years in fintech</strong>, currently at <a href="https://pax2pay.com/">Pax2pay</a>, where I work on the customer dashboard and the ledger behind our payment cards. Most of my work is in TypeScript: web components in StencilJS on the frontend, and Cloudflare Workers, Java and Postgres on the backend.
 					</p>
 					<p>
 						Outside of work I develop <a href="https://stochsd.sourceforge.io">StochSD</a>, an open-source simulation tool used in teaching, written in plain JavaScript, HTML and CSS without a framework. Building it from the ground up gave me a solid understanding of how the browser actually works, which makes it easy to pick up new frameworks, whether that's React, Svelte or whatever the team uses.
