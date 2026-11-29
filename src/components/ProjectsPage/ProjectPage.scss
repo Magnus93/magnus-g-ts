@@ -50,20 +50,82 @@
 
 .clicktags {
     padding-bottom: 1em;
+    scroll-margin-top: 5em;
+
+    &__label {
+        font-weight: bold;
+        color: var(--clr-text-hard);
+        margin-bottom: 0.3em;
+    }
+
+    &__status {
+        margin: 0.8em 0 0;
+        font-size: 0.9em;
+    }
+
+    &__clear {
+        font: inherit;
+        padding: 0;
+        border: none;
+        background: none;
+        color: var(--clr-link);
+        text-decoration: underline;
+        cursor: pointer;
+    }
 }
 
 .tag {
-    display: inline-block;
-    margin: 0.2em 1em 0em 0em;
-    padding: 0.1em 0.5em;
-    border-radius: 0.2em;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    margin: 0.3em 0.6em 0em 0em;
+    padding: 0.25em 0.8em;
+    border-radius: 999px;
+    border: 1px solid var(--clr-text-soft);
+    font: inherit;
+    font-size: 0.9em;
     user-select: none;
     cursor: pointer;
     color: var(--clr-text-hard);
     background-color: var(--clr-bg-soft);
+    transition: transform 150ms, box-shadow 150ms, background-color 150ms;
+
+    &:hover,
+    &:focus-visible {
+        transform: translateY(-1px);
+        box-shadow: var(--bx-shadow);
+        border-color: var(--clr-text-hard);
+    }
+
     &.active {
         color: var(--clr-bg-hard);
         background-color: var(--clr-text-hard);
+        border-color: var(--clr-text-hard);
+    }
+
+    .tagcount {
+        font-size: 0.75em;
+        min-width: 1.4em;
+        padding: 0.05em 0.45em;
+        border-radius: 999px;
+        text-align: center;
+        background-color: var(--clr-bg-hard);
+        color: var(--clr-text-soft);
+    }
+
+    &.active .tagcount {
+        background-color: var(--clr-bg-soft);
+        color: var(--clr-text-hard);
+    }
+
+    .tagclear {
+        font-size: 0.8em;
+    }
+
+    &--card {
+        font-size: 0.8em;
+        padding: 0.15em 0.6em;
+        border-color: transparent;
     }
 }
 

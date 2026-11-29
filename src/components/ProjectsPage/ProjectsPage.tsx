@@ -19,6 +19,7 @@ class ProjectsPage extends React.Component {
     }
 
     tags : TagCounter[] = this.getAllTags();
+    filterRef = React.createRef<HTMLDivElement>();
 
     getAllTags() : TagCounter[] {
         let reducer = (acc: TagCounter[], proj: ProjectData) => {
@@ -49,6 +50,11 @@ class ProjectsPage extends React.Component {
         this.setState({ projectData: newProjs, selectedTag: newKeyword });
     }
 
+    filterFromCard(keyword: string) {
+        this.filterProjects(keyword);
+        this.filterRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
     renderProjects() {
         return (
           <div>
@@ -59,16 +65,18 @@ class ProjectsPage extends React.Component {
                     <h2>{proj.title}</h2>
                     <div className="container__infodiv__tagsdiv">
                       {proj.tags.map((tag, tag_index) => {
+                        const active = this.state.selectedTag === tag;
                         return (
-                          <div
+                          <button
+                            type="button"
                             key={"tag" + tag_index}
-                            onClick={this.filterProjects.bind(this, tag)}
-                            className={`tag ${
-                              this.state.selectedTag === tag ? "active" : ""
-                            }`}
+                            onClick={this.filterFromCard.bind(this, tag)}
+                            className={`tag tag--card ${active ? "active" : ""}`}
+                            title={active ? "Show all projects" : `Show only ${tag} projects`}
+                            aria-pressed={active}
                           >
-                            {tag}
-                          </div>
+                            #{tag}
+                          </button>
                         );
                       })}
                     </div>
@@ -106,23 +114,39 @@ class ProjectsPage extends React.Component {
               <p className="mobilepadding">
                 Hi, here are some projects made the last few years.
               </p>
-              <div className="clicktags mobilepadding">
-                Filter:
-                <br />
+              <div className="clicktags mobilepadding" ref={this.filterRef}>
+                <div className="clicktags__label">Filter by technology</div>
                 {this.tags.map((tag, tag_index) => {
+                  const active = this.state.selectedTag === tag.keyword;
                   return (
-                    <div
+                    <button
+                      type="button"
                       key={tag_index}
-                      className={`clicktags__tag tag ${
-                        this.state.selectedTag === tag.keyword ? "active" : ""
-                      }`}
+                      className={`clicktags__tag tag ${active ? "active" : ""}`}
                       onClick={this.filterProjects.bind(this, tag.keyword)}
+                      title={tag.keyword === "" ? "Show all projects" : active ? "Clear filter" : `Show only ${tag.name} projects`}
+                      aria-pressed={active}
                     >
-                      <span className="tagname">{tag.name}</span> &nbsp;
+                      <span className="tagname">{tag.name}</span>
                       <span className="tagcount">{tag.count}</span>
-                    </div>
+                      {active && tag.keyword !== "" && <span className="tagclear" aria-hidden="true">✕</span>}
+                    </button>
                   );
                 })}
+                <p className="clicktags__status" aria-live="polite">
+                  {this.state.selectedTag === "" ? (
+                    <>Showing all {projects.length} projects</>
+                  ) : (
+                    <>
+                      Showing {this.state.projectData.length} of {projects.length} projects tagged{" "}
+                      <strong>{this.state.selectedTag}</strong>
+                      {" · "}
+                      <button type="button" className="clicktags__clear" onClick={this.filterProjects.bind(this, "")}>
+                        ✕ Clear
+                      </button>
+                    </>
+                  )}
+                </p>
               </div>
               {this.renderProjects()}
             </div>
