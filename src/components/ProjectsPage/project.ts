@@ -14,6 +14,8 @@ import scottish from "./img/scottish.png";
 import themechooser from "./img/theme-chooser.png";
 import rgbcomma from "./img/rgb-vscode-extension.png"
 import kronkgame from "./img/kronkgame.jpg";
+import gravity from "./img/gravity.gif"
+import pi from "./img/pi-darts.gif"
 
 interface Link {
     name: string,
@@ -92,7 +94,7 @@ let projects: ProjectData[] = [
         title: "GreyKeep Firefox Addon",
         image: greykeepimg,
         tags: ["JavaScript"],
-        desc: "Firefox addon that changes background in Google Keep from white to a light grey. I prefered to have some contrast between background and the notes so I added it for myself. It's been broken since a long time back, but was fun to learn how to make an extension",
+        desc: "Firefox addon that changes background in Google Keep from white to a light grey. I preferred to have some contrast between background and the notes so I added it for myself. It's been broken since a long time back, but was fun to learn how to make an extension",
         time: "2018 Oct",
         links: [{
             "name": "GreyKeep",
@@ -103,7 +105,7 @@ let projects: ProjectData[] = [
         title: "Old Portfolio website",
         image: oldportfolioimg,
         tags: ["PHP", "CSS"],
-        desc: "The website is unfortunatly not online anymore.",
+        desc: "The website is unfortunately not online anymore.",
         time: "2017",
     },
     {
@@ -124,7 +126,7 @@ let projects: ProjectData[] = [
         title: "Matrix Screen",
         image: matrixscreen,
         tags: ["JavaScript", "HTML", "CSS"],
-        desc: "Matrix screen made with HTML5 Canvas. Does not work well in Firefox, since canvas effects are performance heavy in Firefox.",
+        desc: `The falling green "digital rain" from The Matrix, drawn with HTML5 Canvas. Runs best in Chrome.`,
         time: "2017 Jan",
         links: [
             {
@@ -141,7 +143,7 @@ let projects: ProjectData[] = [
         title: "Flying Christmas Tree Simulator",
         image: flyingtree,
         tags: ["JavaScript", "HTML", "CSS"],
-        desc: "Made with HTML5 Canvas. The simulator perserves both directional momentum and angular momentum.",
+        desc: `Pilot a flying Christmas tree with [controls, e.g. "the arrow keys"]. The physics keeps both linear and angular momentum, so the tree keeps drifting and spinning after you let go, and steering it takes some practice. Made with HTML5 Canvas.`,
         time: "2016 Dec",
         links: [
             {
@@ -155,12 +157,11 @@ let projects: ProjectData[] = [
         ]
     },
     {
-        title: "3D to 2D projection.",
+        title: "3D Projection in PyGame",
         image: [torusprojectiongif, toruswireframegif, torusshadesgif, shapesgif],
         tags: ["Python", "PyGame"],
         desc: `
-            During Linjear Algebra at University I wanted to apply the Math I was learning so I made a simple 3D to 2D projection in PyGame.
-            The program had some simple geometric primitives (sphere, cylinder, torus) that could be rotated with the mouse.
+            While taking linear algebra at university, I wanted to use what I was learning, so I wrote a small 3D renderer in PyGame without any 3D library. It projects simple shapes (sphere, cylinder, torus) onto the screen, draws them as points, wireframes or shaded surfaces, and lets you rotate them with the mouse.
         `,
         time: "2016",
         links: [
@@ -180,6 +181,20 @@ let projects: ProjectData[] = [
         tags: ["C#", "Unity3D"],
         desc: "The game was created at my Computer Graphics Programme (at YRGO). Before this game, I had only done a little python. But when we had a lesson in programming in Unity3D, I discovered that I could easily program in C# as well. So when we had a group project to make a game, I took it upon myself to program the game. The camera followed the character smoothly when it moved. The character also had an HP-bar and a point-bar. Sadly the code is lost to history since I didn't properly back it up.",
         time: "2015"
+    },
+    {
+        title: "Gravity Slingshot",
+        image: gravity,
+        tags: ["Python"],
+        time: "2013",
+        desc: "One of my first games simulated gravity around fixed planets. You launched the player like a slingshot: drag, aim and let go, and gravity bends the path from there."
+    },
+    {
+        title: "Calculating pi",
+        image: pi,
+        tags: ["Python"],
+        time: "2013",
+        desc: "Some of my first programs were small scripts that calculated π and e in different ways, using numerical methods I had read about in school books. The image shows one of them: it throws random darts at a square and counts how many land inside the circle drawn in it. That share is about π/4, which gives an estimate of π. A dart counts as a hit if its distance from the middle, worked out with Pythagoras' theorem, is within the radius."
     }
 ]
 
