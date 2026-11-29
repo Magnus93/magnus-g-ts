@@ -72,7 +72,7 @@ class ProjectsPage extends React.Component {
                         );
                       })}
                     </div>
-                    <p>{proj.desc}</p>
+                    {proj.desc.split("\n").map(text => <p>{text}</p>)}
                     {proj.links?.map((link, link_index) => {
                       return (
                         <div key={link_index} className="project-link-div">

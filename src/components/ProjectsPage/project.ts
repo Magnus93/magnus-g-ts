@@ -26,19 +26,12 @@ export interface ProjectData {
 }
 
 let projects: ProjectData[] = [
-    {
-        title: "Portfolio website",
-        image: portfoliopage,
-        tags: ["React", "TypeScript", "SCSS"],
-        desc: "This portfolio webpage was made by me. It is a responsive website that changes for smaller screens. This can be tested in the browser by making the browser narrower. The webpage also includes a dark mode. you can try it by clicking in the top right corner.",
-        time: "2021 Feb"
-    },
-    {
+        {
         title: "StochSD",
         image: stochsdimg,
         tags: ["JavaScript", "HTML", "CSS", "NW.js"],
-        desc: "I continued development on a Open Source Visual Programming Language for Stochastic System Dynamics. I worked to remove bugs and make the program more pedagogical.",
-        time: "2018 - 2020",
+        desc: "An open-source tool for building and simulating System Dynamics models, including stochastic ones, by drawing them as diagrams. It's used in teaching, among others at SLU, and has been downloaded about 4,000 times in 90 countries. \nI took over the codebase in 2018 and have developed it since, at first as summer jobs and in 2020, and later in my spare time. I fixed bugs, made the program easier for students to learn, and wrote my master's thesis evaluating it for epidemic modelling.",
+        time: "2018 - current",
         links: [
             {
                 name: "StochSD Source Code",
@@ -54,12 +47,19 @@ let projects: ProjectData[] = [
         title: "StochSD Homepage",
         image: stochsdwebpage,
         tags: ["React", "JavaScript", "CSS"],
-        desc: "Made StochSD's official webpage in React.",
+        desc: "Made StochSD's official webpage in React. Although in hindsight I should've just used a simple MD to HTML converter.",
         time: "2019",
         links: [{
             "name": "StochSD Homepage",
-            "href": "https://stochsd.sourceforge.io/homepage/#/"
+            "href": "https://stochsd.sourceforge.io"
         }]
+    },
+    {
+        title: "Portfolio website",
+        image: portfoliopage,
+        tags: ["React", "TypeScript", "SCSS"],
+        desc: "This portfolio webpage was made by me. It is a responsive website that changes for smaller screens. This can be tested in the browser by making the browser narrower. The webpage also includes a dark mode. you can try it by clicking in the top right corner.",
+        time: "2021 Feb"
     },
     {
         title: "Theme Chooser",
