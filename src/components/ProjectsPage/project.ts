@@ -156,7 +156,7 @@ let projects: ProjectData[] = [
     },
     {
         title: "3D to 2D projection.",
-        image: [shapesgif, torusprojectiongif, toruswireframegif, torusshadesgif],
+        image: [torusprojectiongif, toruswireframegif, torusshadesgif, shapesgif],
         tags: ["Python", "PyGame"],
         desc: `
             During Linjear Algebra at University I wanted to apply the Math I was learning so I made a simple 3D to 2D projection in PyGame.
