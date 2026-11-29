@@ -8,6 +8,8 @@
   --bx-shadow: 0px 3px 8px var(--clr-shadow);
   --border: 1px solid var(--clr-text-soft);
   --invert-svg: 1;
+  --clr-link: #8ab4f8;
+  --clr-link-visited: #c58af9;
 }
 
 .lightTheme {
@@ -19,6 +21,8 @@
   --clr-shadow: rgba(0, 0, 0, 0.15);
   --bx-shadow: 0px 3px 8px var(--clr-shadow);
   --invert-svg: 0;
+  --clr-link: #0645ad;
+  --clr-link-visited: #5a3696;
 }
 html {
   overflow: auto;
@@ -57,6 +61,12 @@ body {
 
 p {
   color: var(--clr-text-soft);
+  a {
+    color: var(--clr-link);
+    &:visited {
+      color: var(--clr-link-visited);
+    }
+  }
 }
 
 .header {
