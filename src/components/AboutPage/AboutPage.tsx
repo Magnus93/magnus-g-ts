@@ -29,7 +29,7 @@ class AboutPage extends React.Component {
 			<div className="content-parent magnus-face">
 				<div className="glasses-hover"></div>
 				<div className="content">
-					<h1>Magnus Gustafsson - <span> Web Developer </span></h1>
+					<h1>Magnus Gustafsson - <span> Fullstack Developer </span></h1>
 					<p>
 						I'm a <strong>fullstack developer</strong> in Uppsala with <strong>nearly six years in fintech</strong>, currently at <a href="https://pax2pay.com/">Pax2pay</a>, where I work on the customer dashboard and the ledger behind our payment cards. Most of my work is in TypeScript: web components in StencilJS on the frontend, and Cloudflare Workers, Java and Postgres on the backend.
 					</p>
