@@ -4,6 +4,7 @@ import "./ProjectPage.scss";
 // get our fontawesome imports
 import { faExternalLinkAlt } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import ImageCarousel from "./ImageCarousel";
 import githubIcon from "../AboutPage/svg/github-icon.svg";
 
 interface TagCounter {
@@ -97,11 +98,15 @@ class ProjectsPage extends React.Component {
                     <p className="container__infodiv__time">{proj.time}</p>
                   </div>
                   <div className="container__imgdiv">
-                    <img
-                      className="container__imgdiv__img"
-                      src={proj.image}
-                      alt={proj.title}
-                    />
+                    {Array.isArray(proj.image) ? (
+                      proj.image.length > 1 ? (
+                        <ImageCarousel images={proj.image} alt={proj.title} />
+                      ) : (
+                        <img className="container__imgdiv__img" src={proj.image[0]} alt={proj.title} loading="lazy" />
+                      )
+                    ) : (
+                      <img className="container__imgdiv__img" src={proj.image} alt={proj.title} loading="lazy" />
+                    )}
                   </div>
                 </div>
               );

@@ -2,7 +2,10 @@ import stochsdimg from './img/stochsd.png';
 import portfoliopage from './img/portfolio-page-2021.png';
 import stochsdwebpage from "./img/stochsd-webpage.png";
 import oldportfolioimg from "./img/old-portfolio.jpg";
-import python3d2dimg from "./img/3d-to-2d-python.jpg";
+import shapesgif from "./img/shapes.gif";
+import torusprojectiongif from "./img/torus-projection.gif";
+import torusshadesgif from "./img/torus-shades.gif";
+import toruswireframegif from "./img/torus-point-wireframe-shade.gif";
 import greykeepimg from "./img/greykeep.png";
 import bumptonormal from "./img/BumpNormalMap.png";
 import matrixscreen from "./img/matrixscreenshot.png";
@@ -19,7 +22,8 @@ interface Link {
 
 export interface ProjectData {
     title: string,
-    image: string,
+    /** One image, or several to show in a carousel */
+    image: string | string[],
     tags: string[],
     desc: string,
     time?: string,
@@ -152,7 +156,7 @@ let projects: ProjectData[] = [
     },
     {
         title: "3D to 2D projection.",
-        image: python3d2dimg,
+        image: [shapesgif, torusprojectiongif, toruswireframegif, torusshadesgif],
         tags: ["Python", "PyGame"],
         desc: `
             During Linjear Algebra at University I wanted to apply the Math I was learning so I made a simple 3D to 2D projection in PyGame.
