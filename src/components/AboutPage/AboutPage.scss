@@ -3,7 +3,7 @@
     background-position: bottom left;
     background-repeat: no-repeat;
     background-size: 20em auto;
-    min-height: Max( calc( 100vh - 4em ) , 50em ) ;
+    min-height: Max(calc(100vh - 4em), 60rem);
 }
 
 .glasses-hover {
@@ -12,6 +12,7 @@
     left: 0;
     width: 20em;
     height: 20em;
+
     &::after {
         content: url(../../public/img/glasses.png);
         position: absolute;
@@ -22,6 +23,7 @@
         transform: scale(0.18);
         transition: 1000ms;
     }
+
     &:not(:hover)::after {
         opacity: 0;
         transform: translateX(100vh) scale(0.18);
@@ -32,6 +34,7 @@
 @function inverts($value) {
     @return #{ "invert(" + $value + ")" };
 }
+
 .link {
     display: flex;
     height: 3em;
@@ -45,15 +48,18 @@
     color: var(--clr-text-hard);
     background: var(--clr-bg-hard);
     border: 1px solid var(--clr-bg-soft);
+
     &__img {
         height: 100%;
         margin: 1em;
         filter: inverts(var(--invert-svg));
     }
+
     &__name {
         font-size: 1em;
     }
 }
+
 .link:hover,
 .link:focus {
     box-shadow: var(--bx-shadow);
