@@ -65,6 +65,7 @@ class ProjectsPage extends React.Component {
                 <div key={index} className="container">
                   <div className="container__infodiv">
                     <h2>{proj.title}</h2>
+                    {proj.time && <p className="container__infodiv__time">{proj.time}</p>}
                     <div className="container__infodiv__tagsdiv">
                       {proj.tags.map((tag, tag_index) => {
                         const active = this.state.selectedTag === tag;
@@ -95,7 +96,6 @@ class ProjectsPage extends React.Component {
                         </div>
                       );
                     })}
-                    <p className="container__infodiv__time">{proj.time}</p>
                   </div>
                   <div className="container__imgdiv">
                     {Array.isArray(proj.image) ? (
