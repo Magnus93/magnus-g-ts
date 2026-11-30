@@ -18,19 +18,22 @@
 }
 
 .lightTheme {
-  --clr-nav: rgba(255, 255, 255, 1);
-  --clr-surface: white;
-  --clr-surface-border: #ddd;
-  --clr-bg-hard: white;
-  --clr-bg-soft: #ddd;
-  --clr-text-soft: #222;
-  --clr-text-hard: black;
-  --clr-shadow: rgba(0, 0, 0, 0.15);
+  // Light counterpart of the ember theme: warm white with a faint
+  // blush (top-left) to peach (bottom-right) gradient
+  --clr-nav: #fbf3f4; // matches the blush start of --bg-gradient
+  // Cards that sit on the gradient: mostly-white so a hint of it shows through
+  --clr-surface: rgba(255, 255, 255, 0.6);
+  --clr-surface-border: #ead9da;
+  --clr-bg-hard: #fdf7f5;
+  --clr-bg-soft: #eee1e0;
+  --clr-text-soft: #2a2023;
+  --clr-text-hard: #170f12;
+  --clr-shadow: rgba(66, 35, 47, 0.15);
   --bx-shadow: 0px 3px 8px var(--clr-shadow);
   --invert-svg: 0;
-  --clr-link: #0645ad;
-  --clr-link-visited: #5a3696;
-  --bg-gradient: none;
+  --clr-link: #9b2f4f;
+  --clr-link-visited: #6d2f5a;
+  --bg-gradient: linear-gradient(160deg, #fbf3f4 0%, #fdf8f5 50%, #fdf5ee 100%);
 }
 html {
   overflow: auto;

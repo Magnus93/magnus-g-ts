@@ -36,6 +36,11 @@
     filter: sepia(0.5) hue-rotate(325deg) saturate(1) brightness(0.75) contrast(1.05);
 }
 
+// Light mode: just a touch of warmth, no tint
+.lightTheme .magnus-face::before {
+    filter: sepia(0.25);
+}
+
 .glasses-hover {
     position: absolute;
     bottom: 0;
