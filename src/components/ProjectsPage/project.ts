@@ -16,6 +16,10 @@ import rgbcomma from "./img/rgb-vscode-extension.png"
 import kronkgame from "./img/kronkgame.jpg";
 import gravity from "./img/gravity.gif"
 import pi from "./img/pi-darts.gif"
+import smoothlyInputs from "./img/smoothly-inputs.png"
+import smoothlyButtons from "./img/smoothly-buttons.png"
+import smoothlyModal from "./img/smoothly-modal.png"
+import smoothlySpinner from "./img/smoothly-spinner.gif"
 
 interface Link {
     name: string,
@@ -34,7 +38,7 @@ export interface ProjectData {
 
 let projects: ProjectData[] = [
         {
-        title: "StochSD",
+        title: "StochSD — Open-source simulation tool",
         image: stochsdimg,
         tags: ["JavaScript", "HTML", "CSS", "NW.js"],
         desc: "An open-source tool for building and simulating System Dynamics models, including stochastic ones, by drawing them as diagrams. It's used in teaching, among others at SLU, and has been downloaded about 4,000 times in 90 countries. \nI took over the codebase in 2018 and have developed it since, at first as summer jobs and in 2020, and later in my spare time. I fixed bugs, made the program easier for students to learn, and wrote my master's thesis evaluating it for epidemic modelling.",
@@ -71,6 +75,18 @@ let projects: ProjectData[] = [
             {name: "Extension", href: "https://marketplace.visualstudio.com/items?itemName=magnusg93.css-comma-color"},
             {name: "Source code", href: "https://github.com/Magnus93/css-comma-color"}
         ]
+    },
+    {
+        title: "Open-source libraries (Intergiro / Pax2pay)",
+        image: [smoothlyInputs, smoothlyButtons, smoothlySpinner, smoothlyModal],
+        time: "2021 - 2026",
+        links: [
+            { name: "Smoothly Source Code", href: "https://github.com/utily/smoothly"},
+            { name: "Smoothly Demo", href: "https://smoothly.pages.dev/"},
+            { name: "Tidily Source Code", href: "https://github.com/utily/tidily"},
+        ],
+        tags: ["TypeScript", "StencilJS", "Web Components"],
+        desc: "TypeScript libraries developed at work and used in production. I was one of the main contributors to smoothly, a web-component library built with StencilJS that our dashboards were built on. I also worked on tidily, for formatting and parsing values. Smaller contributions went to isoly, which has types for ISO standards, and cloudly-http and cloudly-router for Cloudflare Workers."
     },
     {
         title: "Portfolio website",
