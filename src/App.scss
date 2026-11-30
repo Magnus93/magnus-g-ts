@@ -18,6 +18,9 @@
   --invert-svg: 1;
   --clr-link: #ffb27a;
   --clr-link-visited: #f2a0b8;
+  // Divider between projects: lighter wine and orange so they show on the dark background
+  --clr-divider-start: #a5536f;
+  --clr-divider-end: #c27a4e;
   --bg-gradient: linear-gradient(160deg, #42232f 0%, #31212a 50%, #3a2419 100%);
 }
 
@@ -39,6 +42,9 @@
   --invert-svg: 0;
   --clr-link: #9b2f4f;
   --clr-link-visited: #6d2f5a;
+  // Divider between projects: soft wine and orange
+  --clr-divider-start: #d6a3b1;
+  --clr-divider-end: #e3b48f;
   --bg-gradient: linear-gradient(160deg, #fbf3f4 0%, #fdf8f5 50%, #fdf5ee 100%);
 }
 html {
