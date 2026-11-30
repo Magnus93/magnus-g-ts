@@ -1,4 +1,9 @@
 
+// Two-column project layout needs more room than the single-column About page
+.projects-page {
+    --content-max: 1100px;
+}
+
 .content {
     margin-top: 1em;
     padding: 0em;
@@ -257,13 +262,14 @@
         &::before {
             content: none;
         }
+        // Image 55% / text 45%: enough width for comfortable line lengths
         &__infodiv {
-            width: 37%;
+            width: 45%;
             box-sizing: border-box;
             padding: 0em 1em;
         }
         &__imgdiv {
-            width: 66%;
+            width: 55%;
             box-sizing: border-box;
         }
     }

@@ -117,7 +117,7 @@ class ProjectsPage extends React.Component {
 
     render() {
         return (
-          <div className="content-parent">
+          <div className="content-parent projects-page">
             <div className="content">
               <h1 className="mobilepadding">Magnus Gustafsson</h1>
               <p className="mobilepadding">

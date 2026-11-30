@@ -10,6 +10,11 @@
     box-sizing: border-box;
 
     // Keep text and link cards off the screen edges on phones
+    // Narrower column than the Projects page, so paragraphs stay at a
+    // comfortable reading length (~70 characters) and the heading, text
+    // and link cards all share the same width
+    --content-max: 680px;
+
     .content {
         padding-inline: 1rem;
     }
@@ -110,9 +115,9 @@
         }
     }
 }
-/* Wide screens: the portrait fits in the empty space left of the 900px
-   content column (900px + 2 × 20em ≈ 96em), so no room needs reserving below the text */
-@media screen and (min-width: 96em) {
+/* Wide screens: the portrait fits in the empty space left of the 680px
+   content column (680px + 2 × 20rem ≈ 83em), so no room needs reserving below the text */
+@media screen and (min-width: 83em) {
     .magnus-face {
         padding-bottom: 0;
     }
