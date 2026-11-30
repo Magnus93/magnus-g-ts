@@ -1,9 +1,13 @@
 .magnus-face {
+    // Width of the portrait. The image is square, so this is also its height.
+    --face-size: 20rem;
     background-image: url(../ProjectsPage/img/magnus_crop_greyscale.png);
     background-position: bottom left;
     background-repeat: no-repeat;
-    background-size: 20em auto;
-    min-height: Max(calc(100vh - 4em), 60rem);
+    background-size: var(--face-size) auto;
+    min-height: 100vh;
+    padding-bottom: var(--face-size);
+    box-sizing: border-box;
 
     // Keep text and link cards off the screen edges on phones
     .content {
@@ -15,8 +19,8 @@
     position: absolute;
     bottom: 0;
     left: 0;
-    width: 20em;
-    height: 20em;
+    width: var(--face-size);
+    height: var(--face-size);
 
     &::after {
         content: url(../../public/img/glasses.png);
@@ -78,5 +82,12 @@
         &__name {
             font-size: 1.5em;
         }
+    }
+}
+/* Wide screens: the portrait fits in the empty space left of the 900px
+   content column (900px + 2 × 20em ≈ 96em), so no room needs reserving below the text */
+@media screen and (min-width: 96em) {
+    .magnus-face {
+        padding-bottom: 0;
     }
 }
