@@ -1,10 +1,10 @@
 .magnus-face {
     // Width of the portrait. The image is square, so this is also its height.
     --face-size: 20rem;
-    background-image: url(../ProjectsPage/img/magnus_crop_greyscale.png);
-    background-position: bottom left;
-    background-repeat: no-repeat;
-    background-size: var(--face-size) auto;
+    // Own stacking context, so the portrait (z-index -1) sits behind the text
+    // but still in front of the page background
+    position: relative;
+    z-index: 0;
     min-height: 100vh;
     padding-bottom: var(--face-size);
     box-sizing: border-box;
@@ -13,6 +13,27 @@
     .content {
         padding-inline: 1rem;
     }
+
+    // The portrait lives in a pseudo-element so a filter can tint it without
+    // affecting the text
+    &::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        z-index: -1;
+        width: var(--face-size);
+        height: var(--face-size);
+        background: url(../ProjectsPage/img/magnus_crop_greyscale.png) bottom left / contain no-repeat;
+        pointer-events: none;
+    }
+}
+
+// Dark mode: tint the black-and-white photo a warm wine-rose to match the
+// background (sepia adds colour, hue-rotate turns it from orange towards wine).
+// Kept unsaturated and slightly dimmed so the highlights keep their detail.
+.darkTheme .magnus-face::before {
+    filter: sepia(0.5) hue-rotate(325deg) saturate(1) brightness(0.75) contrast(1.05);
 }
 
 .glasses-hover {
@@ -55,8 +76,8 @@
     transition: all;
     transition-duration: 350ms;
     color: var(--clr-text-hard);
-    background: var(--clr-bg-hard);
-    border: 1px solid var(--clr-bg-soft);
+    background: var(--clr-surface);
+    border: 1px solid var(--clr-surface-border);
 
     &__img {
         height: 100%;

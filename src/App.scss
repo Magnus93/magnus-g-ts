@@ -1,19 +1,26 @@
 .darkTheme {
-  --clr-nav: #2f3036;
-  --clr-bg-hard: #2f3036;
-  --clr-bg-soft: #494b53;
-  --clr-text-soft: #ddd;
-  --clr-text-hard: white;
-  --clr-shadow: rgba(0, 0, 0, 0.3);
+  // Warm "ember" dark theme: wine red (top-left) into burnt orange (bottom-right)
+  --clr-nav: #42232f; // matches the wine-red start of --bg-gradient
+  // Cards that sit on the gradient: a faint warm tint so the gradient shows through
+  --clr-surface: rgba(255, 236, 224, 0.05);
+  --clr-surface-border: rgba(255, 236, 224, 0.14);
+  --clr-bg-hard: #2c2026;
+  --clr-bg-soft: #4b3a3d;
+  --clr-text-soft: #e6dcd7;
+  --clr-text-hard: #fff6f1;
+  --clr-shadow: rgba(0, 0, 0, 0.35);
   --bx-shadow: 0px 3px 8px var(--clr-shadow);
   --border: 1px solid var(--clr-text-soft);
   --invert-svg: 1;
-  --clr-link: #8ab4f8;
-  --clr-link-visited: #c58af9;
+  --clr-link: #ffb27a;
+  --clr-link-visited: #f2a0b8;
+  --bg-gradient: linear-gradient(160deg, #42232f 0%, #31212a 50%, #3a2419 100%);
 }
 
 .lightTheme {
   --clr-nav: rgba(255, 255, 255, 1);
+  --clr-surface: white;
+  --clr-surface-border: #ddd;
   --clr-bg-hard: white;
   --clr-bg-soft: #ddd;
   --clr-text-soft: #222;
@@ -23,6 +30,7 @@
   --invert-svg: 0;
   --clr-link: #0645ad;
   --clr-link-visited: #5a3696;
+  --bg-gradient: none;
 }
 html {
   overflow: auto;
@@ -34,7 +42,9 @@ body {
   position: relative;
 }
 .App {
-  background: var(--clr-bg-hard);
+  background: var(--bg-gradient), var(--clr-bg-hard);
+  // Keep the gradient tied to the screen, so long pages don't stretch it out
+  background-attachment: fixed;
   color: var(--clr-text-soft);
   min-height: 100vh;
   transition-duration: 350ms;
