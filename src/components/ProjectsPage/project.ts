@@ -201,14 +201,14 @@ let projects: ProjectData[] = [
     {
         title: "Gravity Slingshot",
         image: gravity,
-        tags: ["Python"],
+        tags: ["Python", "PyGame"],
         time: "2013",
         desc: "One of my first games simulated gravity around fixed planets. You launched the player like a slingshot: drag, aim and let go, and gravity bends the path from there."
     },
     {
         title: "Calculating pi",
         image: pi,
-        tags: ["Python"],
+        tags: ["Python", "PyGame"],
         time: "2013",
         desc: "Some of my first programs were small scripts that calculated π and e in different ways, using numerical methods I had read about in school books. The image shows one of them: it throws random darts at a square and counts how many land inside the circle drawn in it. That share is about π/4, which gives an estimate of π. A dart counts as a hit if its distance from the middle, worked out with Pythagoras' theorem, is within the radius."
     }
