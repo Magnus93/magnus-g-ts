@@ -39,7 +39,7 @@ class App extends React.Component<{}, {theme: string}> {
             </div>
           </nav>
           <button className="theme-toogle" onClick={this.toogleTheme.bind(this)}>
-            <img src={this.state.theme === "light" ? darkmodeIcon : lightmodeIcon}/>
+            <img src={this.state.theme === "light" ? darkmodeIcon : lightmodeIcon} alt={this.state.theme === "light" ? "Switch to dark mode" : "Switch to light mode"}/>
           </button>
         </div>
         <div>
