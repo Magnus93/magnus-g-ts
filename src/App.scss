@@ -10,7 +10,11 @@
   --clr-text-hard: #fff6f1;
   --clr-shadow: rgba(0, 0, 0, 0.35);
   --bx-shadow: 0px 3px 8px var(--clr-shadow);
-  --border: 1px solid var(--clr-text-soft);
+  // Header: a faint highlight line plus a deep, soft shadow (shadows barely show on dark)
+  --header-border: 1px solid rgba(255, 255, 255, 0.1);
+  // Offset and negative spread cancel the blur upwards, so the shadow only falls
+  // below (otherwise the open phone menu casts a dark band onto the header)
+  --header-shadow: 0 6px 10px -4px rgba(0, 0, 0, 0.45);
   --invert-svg: 1;
   --clr-link: #ffb27a;
   --clr-link-visited: #f2a0b8;
@@ -30,6 +34,8 @@
   --clr-text-hard: #170f12;
   --clr-shadow: rgba(66, 35, 47, 0.15);
   --bx-shadow: 0px 3px 8px var(--clr-shadow);
+  --header-border: none;
+  --header-shadow: var(--bx-shadow);
   --invert-svg: 0;
   --clr-link: #9b2f4f;
   --clr-link-visited: #6d2f5a;
@@ -89,7 +95,7 @@ p {
   position: fixed;
   z-index: 30;
   width: 100%;
-  border-bottom: var(--border);
+  border-bottom: var(--header-border);
 }
 
 .nav-toggle {
@@ -149,9 +155,6 @@ input.nav-toggle:checked ~ label {
     transition: transform 350ms ease-in-out;
   }
 }
-.lightTheme nav {
-  box-shadow: var(--bx-shadow);
-}
 nav {
   background: var(--clr-nav);
   position: absolute;
@@ -164,8 +167,9 @@ nav {
   z-index: -4;
   transform-origin: top;
   transition: transform 500ms ease-in-out;
-  // box-shadow: var(--bx-shadow);
-  border-bottom: var(--border);
+  // On phones the closed menu sits behind the header, so its shadow is the header's shadow
+  box-shadow: var(--header-shadow);
+  border-bottom: var(--header-border);
   .nav-list {
     margin: 0;
     padding: 0;
@@ -214,8 +218,8 @@ nav {
     /*                    space  links           space  */
     grid-template-columns: 1fr minmax(34em, 1fr) 1fr;
   }
-  .lightTheme .header {
-    box-shadow: var(--bx-shadow);
+  .header {
+    box-shadow: var(--header-shadow);
   }
   .nav {
     all: unset;

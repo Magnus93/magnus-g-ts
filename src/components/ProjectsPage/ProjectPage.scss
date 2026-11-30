@@ -45,8 +45,9 @@
 }
 
 .mobilepadding {
-    padding-left: 1em;
-    padding-right: 1em;
+    // rem, not em: with em the large h1 got twice the indent of the text below it
+    padding-left: 1rem;
+    padding-right: 1rem;
 }
 
 .clicktags {
