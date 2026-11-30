@@ -4,6 +4,11 @@
     background-repeat: no-repeat;
     background-size: 20em auto;
     min-height: Max(calc(100vh - 4em), 60rem);
+
+    // Keep text and link cards off the screen edges on phones
+    .content {
+        padding-inline: 1rem;
+    }
 }
 
 .glasses-hover {
