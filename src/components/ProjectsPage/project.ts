@@ -1,5 +1,8 @@
 import stochsdimg from './img/stochsd.png';
-import portfoliopage from './img/portfolio-page-2021.png';
+import portfoliodark from "./img/portfolio-dark.png";
+import portfoliolight from "./img/portfolio-light.png";
+import portfoliodarkphone from "./img/portfolio-dark-phone.png";
+import portfoliolightphone from "./img/portfolio-light-phone.png";
 import stochsdwebpage from "./img/stochsd-webpage.png";
 import oldportfolioimg from "./img/old-portfolio.jpg";
 import shapesgif from "./img/shapes.gif";
@@ -90,10 +93,10 @@ let projects: ProjectData[] = [
     },
     {
         title: "Portfolio website",
-        image: portfoliopage,
+        image: [portfoliodark, portfoliolight, portfoliodarkphone, portfoliolightphone],
         tags: ["React", "TypeScript", "SCSS"],
-        desc: "This portfolio webpage was made by me. It is a responsive website that changes for smaller screens. This can be tested in the browser by making the browser narrower. The webpage also includes a dark mode. you can try it by clicking in the top right corner.",
-        time: "2021 Feb"
+        desc: "The site you're on, built with React, TypeScript and SCSS without a UI library. It works on both phones and desktops, has warm light and dark themes that follow your system setting (switch with the button in the top right), and lets you filter projects by technology. Projects with several images get a small carousel.",
+        time: "2021 - current"
     },
     {
         title: "Theme Chooser",
