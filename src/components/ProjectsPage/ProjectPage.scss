@@ -183,6 +183,30 @@
         background-color: var(--clr-bg-soft);
     }
 
+    // Horizontally scrolling strip of slides; scroll snap gives native swiping
+    &__track {
+        display: flex;
+        height: 100%;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        // Don't trigger the browser's back/forward swipe at the ends
+        overscroll-behavior-x: contain;
+        outline: none;
+        // Hide the scrollbar; arrows, dots and swiping are the controls
+        scrollbar-width: none;
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    &__slide {
+        flex: 0 0 100%;
+        height: 100%;
+        scroll-snap-align: center;
+        // One image per swipe, even with a fast flick
+        scroll-snap-stop: always;
+    }
+
     &__img {
         display: block;
         height: 100%;
