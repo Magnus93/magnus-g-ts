@@ -120,9 +120,6 @@ class ProjectsPage extends React.Component {
           <div className="content-parent projects-page">
             <div className="content">
               <h1 className="mobilepadding">Magnus Gustafsson</h1>
-              <p className="mobilepadding">
-                Hi, here are some projects made the last few years.
-              </p>
               <div className="clicktags mobilepadding" ref={this.filterRef}>
                 <div className="clicktags__label">Filter by technology</div>
                 {this.tags.map((tag, tag_index) => {

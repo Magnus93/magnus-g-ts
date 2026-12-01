@@ -2,6 +2,12 @@
 // Two-column project layout needs more room than the single-column About page
 .projects-page {
     --content-max: 1100px;
+
+    // Space between the page heading and the filter row
+    // (.content h1 is needed to beat the `.content h1 { margin: 0 }` rule below)
+    .content h1 {
+        margin-bottom: 1.25rem;
+    }
 }
 
 .content {
@@ -64,7 +70,7 @@
     &__label {
         font-weight: bold;
         color: var(--clr-text-hard);
-        margin-bottom: 0.3em;
+        margin-bottom: 0.5em;
     }
 
     &__status {
@@ -259,6 +265,10 @@
         flex-direction: row-reverse;
         margin: 5em 0em;
         border: none;
+        // The filter row already ends with spacing, so the first project needs less
+        &:first-child {
+            margin-top: 2.5em;
+        }
         &::before {
             content: none;
         }
