@@ -34,7 +34,7 @@ class AboutPage extends React.Component {
 						I'm a developer in Uppsala with <strong>nearly six years in fintech</strong>, currently at <a href="https://pax2pay.com/">Pax2pay</a>, where I work on the customer dashboard and the ledger behind our payment cards. Most of my work is in TypeScript: web components in StencilJS on the frontend, and Cloudflare Workers, Java and Postgres on the backend.
 					</p>
 					<p>
-						Outside of work I develop <a href="https://stochsd.sourceforge.io">StochSD</a>, an open-source simulation tool used in teaching, written in plain JavaScript, HTML and CSS without a framework. Building it from the ground up gave me a solid understanding of how the browser actually works, which makes it easy to pick up new frameworks, whether that's React, Svelte or whatever the team uses.
+						Since 2018 I've developed <a href="https://stochsd.sourceforge.io">StochSD</a> outside of work. It's an open-source simulation tool used in teaching, written in plain JavaScript, HTML and CSS without a framework. Working on it has given me a solid understanding of how the browser actually works, which makes new frameworks quick to pick up.
 					</p>
 					{links.map((l) => {
 						return (
