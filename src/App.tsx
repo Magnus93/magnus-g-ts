@@ -1,6 +1,6 @@
 import React from "react";
 import "./App.scss";
-import { BrowserRouter, Switch, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import ProjectsPage from "./components/ProjectsPage";
 import AboutPage from "./components/AboutPage";
 import darkmodeIcon from "./public/img/darkmode-icon.svg";
@@ -44,17 +44,12 @@ class App extends React.Component<{}, {theme: string}> {
         </div>
         <div>
           <BrowserRouter>
-              <Switch>
-                <Route path="/projects">
-                  <ProjectsPage/>
-                </Route>
-                <Route path="/about">
-                  <AboutPage/>
-                </Route>
-                <Route path="/">
-                  <AboutPage/>
-                </Route>
-              </Switch>
+              <Routes>
+                <Route path="/projects" element={<ProjectsPage/>} />
+                <Route path="/about" element={<AboutPage/>} />
+                {/* Any other path shows the About page, as before */}
+                <Route path="*" element={<AboutPage/>} />
+              </Routes>
           </BrowserRouter>
         </div>
       </div>
