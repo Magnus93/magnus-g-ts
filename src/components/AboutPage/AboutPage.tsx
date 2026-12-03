@@ -1,6 +1,6 @@
 import React from "react";
 import "./AboutPage.scss";
-import { IconBrandGithubFilled, IconBrandLinkedinFilled, IconFileCvFilled, type Icon } from "@tabler/icons-react";
+import { IconBrandGithub, IconBrandLinkedin, IconFileCv, type Icon } from "@tabler/icons-react";
 
 interface Link {
 	icon: Icon
@@ -10,17 +10,17 @@ interface Link {
 
 let links: Link[] = [
 	{
-		icon: IconBrandLinkedinFilled,
+		icon: IconBrandLinkedin,
 		name: "LinkedIn/in/magnus-g",
 		href: "https://www.linkedin.com/in/magnus-g/"
 	},
 	{
-		icon: IconBrandGithubFilled,
+		icon: IconBrandGithub,
 		name: "GitHub.com/Magnus93",
 		href: "https://github.com/Magnus93"
 	},
 	{
-		icon: IconFileCvFilled,
+		icon: IconFileCv,
 		name: "cv.magnusg.net",
 		href: "https://cv.magnusg.net"
 	}
@@ -49,7 +49,7 @@ class AboutPage extends React.Component {
 								target="_blank"
 								rel="noreferrer"
 							>
-								<l.icon className="link__img" aria-hidden="true" />
+								<l.icon className="link__img" stroke={1.25} aria-hidden="true" />
 								<span className="link__name">{l.name}</span>
 							</a>
 						);
