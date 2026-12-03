@@ -1,6 +1,5 @@
 import React from "react";
-import { faChevronLeft, faChevronRight } from "@fortawesome/free-solid-svg-icons";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { IconChevronLeft, IconChevronRight } from "@tabler/icons-react";
 
 interface Props {
     images: string[]
@@ -98,7 +97,7 @@ class ImageCarousel extends React.Component<Props, State> {
                         onClick={() => this.go(index - 1)}
                         aria-label="Previous image"
                     >
-                        <FontAwesomeIcon icon={faChevronLeft} />
+                        <IconChevronLeft size="1.25em" stroke={2.5} aria-hidden="true" />
                     </button>
                     <button
                         type="button"
@@ -106,7 +105,7 @@ class ImageCarousel extends React.Component<Props, State> {
                         onClick={() => this.go(index + 1)}
                         aria-label="Next image"
                     >
-                        <FontAwesomeIcon icon={faChevronRight} />
+                        <IconChevronRight size="1.25em" stroke={2.5} aria-hidden="true" />
                     </button>
                     <span className="carousel__counter">{index + 1} / {images.length}</span>
                 </div>

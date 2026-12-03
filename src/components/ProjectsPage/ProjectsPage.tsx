@@ -1,11 +1,8 @@
 import React from "react";
 import projects, { ProjectData } from "./project";
 import "./ProjectPage.scss";
-// get our fontawesome imports
-import { faExternalLinkAlt } from "@fortawesome/free-solid-svg-icons";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import ImageCarousel from "./ImageCarousel";
-import githubIcon from "../AboutPage/svg/github-icon.svg";
+import { IconBrandGithub, IconExternalLink } from "@tabler/icons-react";
 
 interface TagCounter {
     name: string
@@ -89,9 +86,9 @@ class ProjectsPage extends React.Component {
                         <div key={link_index} className="project-link-div">
                           <a href={link.href} target="_blank" rel="noreferrer">
                             {link.href.includes("github.com") && (
-                              <img src={githubIcon} className="project-link-icon" alt="" />
+                              <IconBrandGithub className="project-link-icon" aria-hidden="true" />
                             )}
-                            {link.name} <FontAwesomeIcon icon={faExternalLinkAlt} />
+                            {link.name} <IconExternalLink className="project-link-icon project-link-icon--external" aria-hidden="true" />
                           </a>
                         </div>
                       );

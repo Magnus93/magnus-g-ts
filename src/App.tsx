@@ -3,8 +3,7 @@ import "./App.scss";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import ProjectsPage from "./components/ProjectsPage";
 import AboutPage from "./components/AboutPage";
-import darkmodeIcon from "./public/img/darkmode-icon.svg";
-import lightmodeIcon from "./public/img/lightmode-icon.svg";
+import { IconMoon, IconSun } from "@tabler/icons-react";
 
 class App extends React.Component<{}, {theme: string}> {
   constructor(props : any) {
@@ -38,8 +37,12 @@ class App extends React.Component<{}, {theme: string}> {
               <a href="/projects"><span>Projects</span></a>
             </div>
           </nav>
-          <button className="theme-toogle" onClick={this.toogleTheme.bind(this)}>
-            <img src={this.state.theme === "light" ? darkmodeIcon : lightmodeIcon} alt={this.state.theme === "light" ? "Switch to dark mode" : "Switch to light mode"}/>
+          <button
+            className="theme-toogle"
+            onClick={this.toogleTheme.bind(this)}
+            aria-label={this.state.theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
+          >
+            {this.state.theme === "light" ? <IconMoon aria-hidden="true" /> : <IconSun aria-hidden="true" />}
           </button>
         </div>
         <div>

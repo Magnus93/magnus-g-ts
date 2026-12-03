@@ -217,6 +217,8 @@
         position: absolute;
         top: 50%;
         transform: translateY(-50%);
+        display: grid;
+        place-items: center;
         width: 2.5em;
         height: 2.5em;
         border: none;
@@ -275,10 +277,14 @@
 }
 
 .project-link-icon {
+    width: 1em;
     height: 1em;
     vertical-align: -0.125em;
     margin-right: 0.4em;
-    filter: invert(var(--invert-svg));
+
+    &--external {
+        margin-right: 0;
+    }
 }
 
 

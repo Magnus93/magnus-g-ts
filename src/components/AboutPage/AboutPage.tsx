@@ -1,24 +1,28 @@
 import React from "react";
 import "./AboutPage.scss";
-import githubIcon from "./svg/github-icon.svg";
-import linkedinIcon from "./svg/linkedin-icon.svg";
+import { IconBrandGithubFilled, IconBrandLinkedinFilled, IconFileCvFilled, type Icon } from "@tabler/icons-react";
 
 interface Link {
-	icon: string
+	icon: Icon
 	name: string
 	href: string
 }
 
 let links: Link[] = [
 	{
-		icon: linkedinIcon,
+		icon: IconBrandLinkedinFilled,
 		name: "LinkedIn/in/magnus-g",
 		href: "https://www.linkedin.com/in/magnus-g/"
 	},
 	{
-		icon: githubIcon,
+		icon: IconBrandGithubFilled,
 		name: "GitHub.com/Magnus93",
 		href: "https://github.com/Magnus93"
+	},
+	{
+		icon: IconFileCvFilled,
+		name: "cv.magnusg.net",
+		href: "https://cv.magnusg.net"
 	}
 ];
 
@@ -45,7 +49,7 @@ class AboutPage extends React.Component {
 								target="_blank"
 								rel="noreferrer"
 							>
-								<img src={l.icon} className="link__img" alt={l.name} />
+								<l.icon className="link__img" aria-hidden="true" />
 								<span className="link__name">{l.name}</span>
 							</a>
 						);

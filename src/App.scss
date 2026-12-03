@@ -15,7 +15,6 @@
   // Offset and negative spread cancel the blur upwards, so the shadow only falls
   // below (otherwise the open phone menu casts a dark band onto the header)
   --header-shadow: 0 6px 10px -4px rgba(0, 0, 0, 0.45);
-  --invert-svg: 1;
   --clr-link: #ffb27a;
   --clr-link-visited: #f2a0b8;
   // Divider between projects: lighter wine and orange so they show on the dark background
@@ -39,7 +38,6 @@
   --bx-shadow: 0px 3px 8px var(--clr-shadow);
   --header-border: none;
   --header-shadow: var(--bx-shadow);
-  --invert-svg: 0;
   --clr-link: #9b2f4f;
   --clr-link-visited: #6d2f5a;
   // Divider between projects: soft wine and orange
@@ -66,10 +64,6 @@ body {
   transition-timing-function: ease-in-out;
 }
 
-@function inverts($value) {
-  @return #{ "invert(" + $value + ")" };
-}
-
 .theme-toogle {
   position: absolute;
   right: 0;
@@ -78,9 +72,11 @@ body {
   border: none;
   background-color: transparent;
   outline: none;
-  img {
+  color: var(--clr-text-hard);
+  cursor: pointer;
+  svg {
+    width: 2em;
     height: 2em;
-    filter: inverts(var(--invert-svg));
   }
 }
 
