@@ -44,7 +44,7 @@ let projects: ProjectData[] = [
         title: "StochSD — Open-source simulation tool",
         image: stochsdimg,
         tags: ["JavaScript", "HTML", "CSS", "NW.js"],
-        desc: "An open-source tool for building and simulating System Dynamics models, including stochastic ones, by drawing them as diagrams. It's used in teaching, among others at SLU, and has been downloaded about 4,000 times in 90 countries. \nI took over the codebase in 2018 and have developed it since, at first as summer jobs and in 2020, and later in my spare time. I fixed bugs, made the program easier for students to learn, and wrote my master's thesis evaluating it for epidemic modelling.",
+        desc: "An open-source tool for building and simulating System Dynamics models, including stochastic ones, by drawing them as diagrams. It's used in teaching, among others at SLU, and has been downloaded about 4,000 times in 90 countries. \nI took over the codebase in 2018 and have developed it since, at first as summer jobs and in 2020, and later in my spare time. I fixed bugs, developed new features, and wrote my master's thesis evaluating it for epidemic modelling.",
         time: "2018 - current",
         links: [
             {
