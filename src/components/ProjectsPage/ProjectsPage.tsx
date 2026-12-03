@@ -31,7 +31,7 @@ class ProjectsPage extends React.Component {
                     // tag not included => add tag
                     acc.push({name: tag, keyword: tag, count: 1});
                 } else {
-                    // tag already included => increament counter for tag
+                    // tag already included => increment counter for tag
                     acc[index].count++;
                 }
             });
